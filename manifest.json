@@ -1,0 +1,26 @@
+{
+  "name": "FarmacoSeguridad",
+  "short_name": "FarmacoSeg",
+  "description": "Tu espacio para cuidar tus medicamentos de forma clara, sencilla y confiable.",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3FDE6",
+  "theme_color": "#0E7A58",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
